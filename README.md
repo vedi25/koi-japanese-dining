@@ -243,24 +243,24 @@ Before adapting this project for a real restaurant, replace the demo contact inf
 ## Website Screenshots
 
 ### Homepage
-![KŌI Homepage](screenshots/homepage.webp)
+![KŌI Homepage](homepage.webp.png)
 
 ### Our Story
-![Our Story](screenshots/our-story.webp)
+![Our Story](our-story.webp.png)
 
 ### Seasonal Menu
-![Seasonal Menu](screenshots/seasonal-menu.webp)
+![Seasonal Menu](seasonal-menu.webp.png)
 
 ### Chef's Specials
-![Chef's Specials](screenshots/chefs-specials.webp)
+![Chef's Specials](chefs-specials.webp.png)
 
 ### Gallery & Dining Experience
-![Dining Room](screenshots/gallery-dining.webp)
+![Dining Room](gallery-dining.webp.png)
 
-![Private Dining](screenshots/private-dining.webp)
+![Private Dining](private-dining.webp.png)
 
 ### Reservations
-![Reservation Interface](screenshots/reservations.webp)
+![Reservation Interface](reservations.webp.png)
 
 ---
 
