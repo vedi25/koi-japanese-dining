@@ -240,12 +240,35 @@ Before adapting this project for a real restaurant, replace the demo contact inf
 
 ---
 
+## Website Screenshots
+
+### Homepage
+![KŌI Homepage](screenshots/homepage.webp)
+
+### Our Story
+![Our Story](screenshots/our-story.webp)
+
+### Seasonal Menu
+![Seasonal Menu](screenshots/seasonal-menu.webp)
+
+### Chef's Specials
+![Chef's Specials](screenshots/chefs-specials.webp)
+
+### Gallery & Dining Experience
+![Dining Room](screenshots/gallery-dining.webp)
+
+![Private Dining](screenshots/private-dining.webp)
+
+### Reservations
+![Reservation Interface](screenshots/reservations.webp)
+
+---
+
 ## Connect
 
 - **GitHub:** https://github.com/vedi25
 - **Portfolio:** Coming soon
-- **LinkedIn:** Add your LinkedIn profile URL here
-
+- **LinkedIn:** https://www.linkedin.com/in/vedika-sanghrajka-bbb322406/
 ---
 
 *Designed with a passion for creative technology, immersive digital experiences, and modern web development.*
