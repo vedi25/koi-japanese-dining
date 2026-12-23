@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { ArrowUpRight } from 'lucide-react';
 import {
   DISH_CATEGORIES,
+  FULL_MENU_ITEMS,
   INTERACTIVE_MENU_DISHES,
   type DishCategory,
   type MenuDishItem,
@@ -101,7 +102,7 @@ export function MenuSection({ onOpenFullMenu, onReserveClick }: MenuSectionProps
           <EditorialReveal delay={0.1} className="flex flex-col sm:flex-row sm:items-center gap-6">
             <p className="text-sm text-[#B4ABA0] max-w-xs leading-[1.7]">
               Select any dish for ingredients and provenance, or open the full visual
-              menu with all sixteen seasonal courses.
+              menu with all {FULL_MENU_ITEMS.length} seasonal offerings.
             </p>
             <MagneticButton strength={0.26} maxOffset={9}>
               <button
@@ -190,7 +191,7 @@ export function MenuSection({ onOpenFullMenu, onReserveClick }: MenuSectionProps
             onClick={onOpenFullMenu}
             className="group inline-flex items-center gap-1.5 text-[#F3EDE4] hover:text-[#C5A267] border-b border-[#C5A267]/40 hover:border-[#C5A267] pb-0.5 whitespace-nowrap self-start sm:self-auto transition-colors"
           >
-            <span>Open full visual menu &amp; sake list (16 dishes)</span>
+            <span>Open full visual menu &amp; sake list ({FULL_MENU_ITEMS.length} dishes)</span>
             <ArrowUpRight
               className="w-3.5 h-3.5 stroke-[1.5] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
               aria-hidden="true"

@@ -12,7 +12,7 @@ A fictional luxury Japanese omakase restaurant website concept designed and engi
 
 - **Cinematic Hero Experience:** Layered background photography with scroll parallax, gentle mouse-driven micro-parallax, a warm golden spotlight following fine pointers, staggered masked headline reveals, an animated *Explore Menu* highlight, and a floating sake photography card with spring 3D tilt and a slow gold border reflection.
 - **Editorial Storytelling & Philosophy:** Two-column craftsmanship feature with clip-path image reveal, ambient warm lighting sheen, drifting Japanese calligraphy accents (`心`), and atelier metrics.
-- **Interactive Seasonal Menu & Full Visual Drawer:** Category-filtered showcase (`All`, `Sushi`, `Sashimi`, `Rolls`, `Ramen`, `Signature Dishes`, `Desserts`) plus a slide-over 16-dish visual menu drawer, each card featuring spring 3D tilt, cursor-following soft spotlight, layered image motion, and a keyboard-accessible dish detail modal.
+- **Interactive Seasonal Menu & Full Visual Drawer:** Category-filtered 15-dish showcase (`All`, `Nigiri & Sushi`, `Sashimi`, `Signature Rolls`, `Otsumami`, `Warm Plates & Robata`, `Ramen & Rice Bowls`, `Desserts`) plus a slide-over 27-dish visual menu drawer (including `Sake & Tea` pairings), each card featuring spring 3D tilt, cursor-following soft spotlight, layered image motion, and a keyboard-accessible dish detail modal.
 - **Chef's Specials & 18-Course Omakase Centerpiece:** Alternating feature spreads with directional clip-path reveals, provenance details, and course progression breakdown.
 - **Curated Photography Exhibition Gallery:** Asymmetrical alternating-parallax masonry grid with per-plate spring 3D tilt, warm golden cursor reflections, architectural corner ticks, subtle Japanese plate marks (`間`, `酒`, `技`, `室`, `茶`), hover editorial captions, and a fullscreen directional lightbox with Escape and arrow-key navigation plus a clickable plate index rail.
 - **Horizontal Experience Showcase:** Snap-scrolling storytelling sequence with a live scroll-linked progress rail, chapter selector (`01`–`05`), and private dining details.
@@ -74,7 +74,7 @@ npm run clean
     ├── index.css               # Tailwind v4 theme tokens, button sweeps, keyframes, cursor rules
     ├── data/
     │   └── restaurant.ts       # Demo restaurant copy, menu items, gallery & image manifest
-    ├── assets/images/          # 20 bespoke food/interior JPEGs + 2 SVG monograph plates
+    ├── assets/images/          # 29 bespoke food/interior JPEGs + 2 SVG monograph plates
     └── components/             # Modular sections, interactive cards, cursor, modals & drawers
 ```
 

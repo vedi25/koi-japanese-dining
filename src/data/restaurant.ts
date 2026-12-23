@@ -21,6 +21,15 @@ export const RESTAURANT_IMAGES = {
   dishMatsutake: '/src/assets/images/dish_matsutake_mushi_1798022862932.jpg',
   plateAnkimo: '/src/assets/images/plate_ankimo_terrine.svg',
   plateGyokuro: '/src/assets/images/plate_gyokuro_tea.svg',
+  dishHamachiCrudo: '/src/assets/images/dish_hamachi_crudo_1798026257678.jpg',
+  dishHirameUsuzukuri: '/src/assets/images/dish_hirame_usuzukuri_1798026256233.jpg',
+  dishNegitoroTemaki: '/src/assets/images/dish_negitoro_temaki_1798026258413.jpg',
+  dishHotateRoll: '/src/assets/images/dish_hotate_roll_1798026258249.jpg',
+  dishGindaraCod: '/src/assets/images/dish_gindara_cod_1798026257906.jpg',
+  dishWagyuKushiyaki: '/src/assets/images/dish_wagyu_kushiyaki_1798026277989.jpg',
+  dishUnagiDonburi: '/src/assets/images/dish_unagi_donburi_1798026278783.jpg',
+  dishYuzuRamen: '/src/assets/images/dish_yuzu_ramen_1798026278990.jpg',
+  dishYuzuMonaka: '/src/assets/images/dish_yuzu_monaka_1798026277814.jpg',
 } as const;
 
 export const RESTAURANT_INFO = {
@@ -45,20 +54,22 @@ export const RESTAURANT_INFO = {
 
 export type DishCategory =
   | 'All'
-  | 'Sushi'
+  | 'Nigiri & Sushi'
   | 'Sashimi'
-  | 'Rolls'
-  | 'Ramen'
-  | 'Signature Dishes'
+  | 'Signature Rolls'
+  | 'Otsumami'
+  | 'Warm Plates & Robata'
+  | 'Ramen & Rice Bowls'
   | 'Desserts';
 
 export const DISH_CATEGORIES: DishCategory[] = [
   'All',
-  'Sushi',
+  'Nigiri & Sushi',
   'Sashimi',
-  'Rolls',
-  'Ramen',
-  'Signature Dishes',
+  'Signature Rolls',
+  'Otsumami',
+  'Warm Plates & Robata',
+  'Ramen & Rice Bowls',
   'Desserts',
 ];
 
@@ -79,7 +90,7 @@ export interface MenuDishItem {
 export const INTERACTIVE_MENU_DISHES: MenuDishItem[] = [
   {
     id: 'd-otoro',
-    category: 'Sushi',
+    category: 'Nigiri & Sushi',
     name: 'Aged Hon-Maguro Otoro',
     japaneseName: '熟成大トロ',
     origin: 'Oma, Aomori',
@@ -93,7 +104,7 @@ export const INTERACTIVE_MENU_DISHES: MenuDishItem[] = [
   },
   {
     id: 'd-kohada',
-    category: 'Sushi',
+    category: 'Nigiri & Sushi',
     name: 'Silver-Skinned Kohada',
     japaneseName: '小肌',
     origin: 'Amakusa Coast',
@@ -104,6 +115,20 @@ export const INTERACTIVE_MENU_DISHES: MenuDishItem[] = [
     price: '$24',
     image: RESTAURANT_IMAGES.galleryKohada,
     imageAlt: 'Diamond-scored silver-skinned Kohada gizzard shad nigiri on ash Shigaraki stoneware beside pickled ginger',
+  },
+  {
+    id: 'd-uni',
+    category: 'Nigiri & Sushi',
+    name: 'Hokkaido Bafun Uni & Ikura',
+    japaneseName: '馬糞雲丹と幾らの小丼',
+    origin: 'Rishiri Island',
+    note: 'Warm akazu shari',
+    description:
+      'Creamy wild sea urchin and soy-marinated salmon roe layered over warm red-vinegar rice beside flame-toasted Ariake nori.',
+    ingredients: ['Rishiri Bafun sea urchin', 'House-cured ikura roe', 'Warm akazu rice', 'Flame-toasted Ariake nori', 'Light dashi soy'],
+    price: '$54',
+    image: RESTAURANT_IMAGES.menuUni,
+    imageAlt: 'Hokkaido Bafun sea urchin and amber ikura salmon roe over warm rice in a dark ceramic bowl',
   },
   {
     id: 'd-sashimi',
@@ -120,8 +145,22 @@ export const INTERACTIVE_MENU_DISHES: MenuDishItem[] = [
     imageAlt: 'Seasonal sashimi moriwase platter over hand-chiseled ice inside a dark ceramic vessel with shiso blossoms',
   },
   {
+    id: 'd-hamachi-crudo',
+    category: 'Sashimi',
+    name: 'Hamachi & Yuzu Kosho Crudo',
+    japaneseName: '鰤の柚子胡椒カルパッチョ',
+    origin: 'Kagoshima Bay',
+    note: 'Citrus ponzu dressing',
+    description:
+      'Silky winter yellowtail sashimi bathed in bright yuzu ponzu, accented with emerald yuzu kosho, serrano, and purple shiso blossom.',
+    ingredients: ['Kagoshima yellowtail hamachi', 'Fresh yuzu ponzu', 'Emerald yuzu kosho', 'Thin serrano slice', 'Purple shiso blossom'],
+    price: '$34',
+    image: RESTAURANT_IMAGES.dishHamachiCrudo,
+    imageAlt: 'Silky sliced yellowtail hamachi sashimi crudo in yuzu ponzu with emerald yuzu kosho and shiso blossom on matte black stoneware',
+  },
+  {
     id: 'd-roll',
-    category: 'Rolls',
+    category: 'Signature Rolls',
     name: 'Unagi & Torched Toro Maki',
     japaneseName: '鰻と炙りトロ巻き',
     origin: 'Ariake Nori',
@@ -134,8 +173,78 @@ export const INTERACTIVE_MENU_DISHES: MenuDishItem[] = [
     imageAlt: 'Precision-cut unagi and torched bluefin maki sushi roll plated on dark obsidian slate',
   },
   {
+    id: 'd-negitoro-temaki',
+    category: 'Signature Rolls',
+    name: 'Crispy Negitoro & Caviar Temaki',
+    japaneseName: 'ネギトロとキャビアの手巻き',
+    origin: 'Oma & Ariake',
+    note: 'Served immediately',
+    description:
+      'Hand-rolled crackling roasted nori cradling finely chopped bluefin toro, shaved scallion rings, and glossy Kaluga caviar.',
+    ingredients: ['Chopped bluefin toro', 'Kaluga caviar', 'Flame-toasted Ariake nori', 'Micro negi scallions', 'Warm akazu shari'],
+    price: '$38',
+    image: RESTAURANT_IMAGES.dishNegitoroTemaki,
+    imageAlt: 'Crisp Ariake nori hand roll temaki filled with silky chopped bluefin toro, scallions, and black caviar on dark cedar',
+  },
+  {
+    id: 'd-kegani',
+    category: 'Otsumami',
+    name: 'Kegani Hair Crab & Tosazu',
+    japaneseName: '毛蟹の土佐酢ジュレ',
+    origin: 'Hokkaido',
+    note: 'Chilled starter',
+    description:
+      'Hand-picked Hokkaido horsehair crab layered under sparkling amber tosazu dashi jelly with finger lime caviar and chrysanthemum petals.',
+    ingredients: ['Hokkaido horsehair crab', 'Amber tosazu dashi jelly', 'Finger lime caviar', 'Chrysanthemum petals', 'Kyuri cucumber'],
+    price: '$46',
+    image: RESTAURANT_IMAGES.dishKegani,
+    imageAlt: 'Hand-picked Hokkaido Kegani horsehair crab crowned with amber tosazu jelly, finger lime pearls, and chrysanthemum petals on dark stoneware',
+  },
+  {
+    id: 'd-awabi',
+    category: 'Otsumami',
+    name: 'Steamed Awabi with Liver Sauce',
+    japaneseName: '蒸し鮑 肝ソース',
+    origin: 'Chiba Coast',
+    note: 'Six-hour sake braise',
+    description:
+      'Tender black abalone slowly braised in junmai sake, plated warm with velvety kimo liver emulsion and a spoonful of akazu shari.',
+    ingredients: ['Chiba black abalone', 'Junmai sake braise', 'Kimo liver emulsion', 'Warm akazu shari', 'Edible gold leaf'],
+    price: '$58',
+    image: RESTAURANT_IMAGES.dishAwabi,
+    imageAlt: 'Thick sliced sake-steamed black awabi abalone glazed in olive-emerald liver emulsion beside warm akazu shari rice',
+  },
+  {
+    id: 'd-wagyu',
+    category: 'Warm Plates & Robata',
+    name: 'A5 Miyazaki Wagyu Tataki',
+    japaneseName: '宮崎牛炙りたたき',
+    origin: 'Miyazaki Prefecture',
+    note: 'Binchotan seared',
+    description:
+      'Ribeye cap kissed over white Kishu oak charcoal, plated rare with aged yuzu ponzu gelee, shaved white negi, and blossom shiso.',
+    ingredients: ['A5 Miyazaki ribeye cap', 'Kishu Binchotan sear', 'Aged yuzu ponzu gelee', 'Micro-shiso', 'Shaved white negi', 'Flaky sea salt'],
+    price: '$68',
+    image: RESTAURANT_IMAGES.menuWagyu,
+    imageAlt: 'Seared rare A5 Miyazaki Wagyu beef tataki slices on a deep burgundy ceramic plate',
+  },
+  {
+    id: 'd-gindara',
+    category: 'Warm Plates & Robata',
+    name: 'Gindara Saikyo Yaki',
+    japaneseName: '銀鱈西京焼き',
+    origin: 'Kyoto White Miso',
+    note: '72-hour marinated',
+    description:
+      'Sablefish black cod cured three days in sweet Kyoto Saikyo white miso, roasted until caramelized and served with pickled hajikami ginger.',
+    ingredients: ['Alaskan black cod', 'Kyoto Saikyo white miso', 'Hon-mirin glaze', 'Pickled hajikami ginger', 'Micro shiso'],
+    price: '$48',
+    image: RESTAURANT_IMAGES.dishGindaraCod,
+    imageAlt: 'Caramelized miso-glazed black cod gindara saikyo yaki on matte charcoal stoneware with pickled hajikami ginger stem',
+  },
+  {
     id: 'd-ramen',
-    category: 'Ramen',
+    category: 'Ramen & Rice Bowls',
     name: 'Black Truffle Duck Ramen',
     japaneseName: '黒トリュフ鴨だし拉麺',
     origin: 'Kyoto-style dashi',
@@ -148,32 +257,18 @@ export const INTERACTIVE_MENU_DISHES: MenuDishItem[] = [
     imageAlt: 'Truffle duck dashi ramen with handmade noodles, duck slices, jammy egg, and shaved black truffle in charcoal bowl',
   },
   {
-    id: 'd-uni',
-    category: 'Signature Dishes',
-    name: 'Hokkaido Bafun Uni & Ikura',
-    japaneseName: '馬糞雲丹と幾らの小丼',
-    origin: 'Rishiri Island',
-    note: 'Warm akazu shari',
+    id: 'd-unagi-don',
+    category: 'Ramen & Rice Bowls',
+    name: 'Unagi Kabayaki & Sansho Don',
+    japaneseName: 'うな重・山椒仕立て',
+    origin: 'Shizuoka Style',
+    note: 'Charcoal lacquered',
     description:
-      'Creamy wild sea urchin and soy-marinated salmon roe layered over warm red-vinegar rice beside flame-toasted Ariake nori.',
-    ingredients: ['Rishiri Bafun sea urchin', 'House-cured ikura roe', 'Warm akazu rice', 'Flame-toasted Ariake nori', 'Light dashi soy'],
-    price: '$54',
-    image: RESTAURANT_IMAGES.menuUni,
-    imageAlt: 'Hokkaido Bafun sea urchin and amber ikura salmon roe over warm rice in a dark ceramic bowl',
-  },
-  {
-    id: 'd-wagyu',
-    category: 'Signature Dishes',
-    name: 'A5 Miyazaki Wagyu Tataki',
-    japaneseName: '宮崎牛炙りたたき',
-    origin: 'Miyazaki Prefecture',
-    note: 'Binchotan seared',
-    description:
-      'Ribeye cap kissed over white Kishu oak charcoal, plated rare with aged yuzu ponzu gelee, shaved white negi, and blossom shiso.',
-    ingredients: ['A5 Miyazaki ribeye cap', 'Kishu Binchotan sear', 'Aged yuzu ponzu gelee', 'Micro-shiso', 'Shaved white negi', 'Flaky sea salt'],
-    price: '$68',
-    image: RESTAURANT_IMAGES.menuWagyu,
-    imageAlt: 'Seared rare A5 Miyazaki Wagyu beef tataki slices on a deep burgundy ceramic plate',
+      'Wild-style freshwater eel basted in aged tare soy glaze over steaming Koshihikari rice, dusted with aromatic emerald sansho pepper.',
+    ingredients: ['Charcoal-grilled unagi', 'Aged tare glaze', 'Koshihikari rice', 'Fresh ground sansho pepper', 'Fine green negi'],
+    price: '$46',
+    image: RESTAURANT_IMAGES.dishUnagiDonburi,
+    imageAlt: 'Glossy charcoal-grilled unagi kabayaki fillets over steaming rice in black-and-burgundy lacquer donburi bowl dusted with sansho pepper',
   },
   {
     id: 'd-dessert',
@@ -190,18 +285,18 @@ export const INTERACTIVE_MENU_DISHES: MenuDishItem[] = [
     imageAlt: 'Uji matcha and black sesame mille-crepe beside charcoal gelato and yuzu droplets on pale stoneware',
   },
   {
-    id: 'd-matcha',
+    id: 'd-yuzu-monaka',
     category: 'Desserts',
-    name: 'Ceremonial Matcha & Wagashi',
-    japaneseName: 'お薄と季節の生菓子',
-    origin: 'Kyoto Tea Estate',
-    note: 'Closing ritual',
+    name: 'Yuzu Sorbet & Black Sesame Monaka',
+    japaneseName: '柚子ソルベと黒胡麻最中',
+    origin: 'Kochi & Kyoto',
+    note: 'Kuromitsu finish',
     description:
-      'Hand-whisked stone-milled ceremonial Uji matcha presented in matte black Raku ware alongside seasonal handmade nerikiri.',
-    ingredients: ['Single-origin Uji matcha', 'White bean nerikiri', 'Spring water infused at 75°C', 'Natural seasonal blossom'],
+      'Crisp golden rice wafer shell cradling bright Kochi yuzu sorbet, velvety black sesame cream, and aged Okinawa kuromitsu syrup.',
+    ingredients: ['Kochi yuzu sorbet', 'Black sesame cream', 'Artisanal monaka wafer', 'Okinawa kuromitsu syrup', 'Grated yuzu zest'],
     price: '$22',
-    image: RESTAURANT_IMAGES.galleryMatcha,
-    imageAlt: 'Freshly whisked emerald Uji matcha in a matte black Raku bowl beside bamboo whisk and burgundy sweet box',
+    image: RESTAURANT_IMAGES.dishYuzuMonaka,
+    imageAlt: 'Crisp golden monaka wafer filled with pale yuzu sorbet, dark black sesame cream, and kuromitsu syrup droplets on obsidian stoneware',
   },
 ];
 
@@ -261,11 +356,14 @@ export const OMAKASE_COURSES_SUMMARY = [
 
 export type MenuCategory =
   | 'All'
+  | 'Nigiri & Sushi'
+  | 'Sashimi'
+  | 'Signature Rolls'
   | 'Otsumami'
-  | 'Nigiri'
-  | 'Warm Plates'
-  | 'Sake & Tea'
-  | 'Dessert';
+  | 'Warm Plates & Robata'
+  | 'Ramen & Rice Bowls'
+  | 'Desserts'
+  | 'Sake & Tea';
 
 export interface FullMenuItem {
   id: string;
@@ -283,57 +381,21 @@ export interface FullMenuItem {
 
 export const MENU_CATEGORIES: MenuCategory[] = [
   'All',
+  'Nigiri & Sushi',
+  'Sashimi',
+  'Signature Rolls',
   'Otsumami',
-  'Nigiri',
-  'Warm Plates',
+  'Warm Plates & Robata',
+  'Ramen & Rice Bowls',
+  'Desserts',
   'Sake & Tea',
-  'Dessert',
 ];
 
 export const FULL_MENU_ITEMS: FullMenuItem[] = [
+  // Nigiri & Sushi (6)
   {
     id: 'm1',
-    category: 'Otsumami',
-    name: 'Kegani Hair Crab & Tosazu',
-    japaneseName: '毛蟹の土佐酢ジュレ',
-    description:
-      'Hand-picked Hokkaido horsehair crab chilled in dashi vinegar jelly with finger lime and chrysanthemum petals.',
-    ingredients: ['Hokkaido horsehair crab', 'Amber tosazu dashi jelly', 'Finger lime caviar', 'Chrysanthemum petals', 'Kyuri cucumber'],
-    origin: 'Hokkaido',
-    price: '$46',
-    image: RESTAURANT_IMAGES.dishKegani,
-    imageAlt: 'Hand-picked Hokkaido Kegani horsehair crab crowned with amber tosazu jelly, finger lime pearls, and chrysanthemum petals on dark stoneware',
-    featured: true,
-  },
-  {
-    id: 'm2',
-    category: 'Otsumami',
-    name: 'Steamed Awabi with Liver Sauce',
-    japaneseName: '蒸し鮑 肝ソース',
-    description:
-      'Six-hour sake-braised black abalone served warm with velvety kimo emulsion and a spoonful of warm shari.',
-    ingredients: ['Chiba black abalone', 'Junmai sake braise', 'Kimo liver emulsion', 'Warm akazu shari', 'Edible gold leaf'],
-    origin: 'Chiba',
-    price: '$58',
-    image: RESTAURANT_IMAGES.dishAwabi,
-    imageAlt: 'Thick sliced sake-steamed black awabi abalone glazed in olive-emerald liver emulsion beside warm akazu shari rice',
-  },
-  {
-    id: 'm3',
-    category: 'Otsumami',
-    name: 'Ankimo Monkfish Terrine',
-    japaneseName: 'あん肝旨煮',
-    description:
-      'Delicate monkfish liver gently poached in sweet soy and mirin, paired with grated Nara-zuke pickled melon.',
-    ingredients: ['Ibaraki monkfish liver', 'Aged soy & Hon-mirin', 'Nara-zuke pickled melon', 'Micro-shiso', 'Grated daikon'],
-    origin: 'Ibaraki',
-    price: '$32',
-    image: RESTAURANT_IMAGES.plateAnkimo,
-    imageAlt: 'Editorial illustration plate for Ankimo Monkfish Terrine poached in sweet soy and mirin',
-  },
-  {
-    id: 'm4',
-    category: 'Nigiri',
+    category: 'Nigiri & Sushi',
     name: 'Aged Hon-Maguro Otoro',
     japaneseName: '熟成大トロ',
     description:
@@ -346,8 +408,8 @@ export const FULL_MENU_ITEMS: FullMenuItem[] = [
     featured: true,
   },
   {
-    id: 'm5',
-    category: 'Nigiri',
+    id: 'm2',
+    category: 'Nigiri & Sushi',
     name: 'Chutoro Zuke',
     japaneseName: '中トロ漬け',
     description:
@@ -359,8 +421,8 @@ export const FULL_MENU_ITEMS: FullMenuItem[] = [
     imageAlt: 'Two glossy ruby-mahogany slices of marinated Chutoro Zuke bluefin nigiri crowned with fresh wasabi on basalt slate',
   },
   {
-    id: 'm6',
-    category: 'Nigiri',
+    id: 'm3',
+    category: 'Nigiri & Sushi',
     name: 'Hokkaido Bafun Uni & Ikura',
     japaneseName: '馬糞雲丹と幾らの小丼',
     description:
@@ -372,8 +434,8 @@ export const FULL_MENU_ITEMS: FullMenuItem[] = [
     imageAlt: 'Hokkaido Bafun sea urchin and translucent amber ikura salmon roe over warm rice in a dark ceramic bowl',
   },
   {
-    id: 'm7',
-    category: 'Nigiri',
+    id: 'm4',
+    category: 'Nigiri & Sushi',
     name: 'Charred Nodoguro',
     japaneseName: '炙りのどぐろ',
     description:
@@ -385,8 +447,8 @@ export const FULL_MENU_ITEMS: FullMenuItem[] = [
     imageAlt: 'Binchotan-charred Nodoguro blackthroat seaperch nigiri finished with flaky salt and sudachi zest on stoneware',
   },
   {
-    id: 'm8',
-    category: 'Nigiri',
+    id: 'm5',
+    category: 'Nigiri & Sushi',
     name: 'Kohada Gizzard Shad',
     japaneseName: '小肌',
     description:
@@ -398,8 +460,8 @@ export const FULL_MENU_ITEMS: FullMenuItem[] = [
     imageAlt: 'Diamond-scored silver-skinned Kohada gizzard shad nigiri on ash Shigaraki stoneware beside pickled ginger',
   },
   {
-    id: 'm9',
-    category: 'Nigiri',
+    id: 'm6',
+    category: 'Nigiri & Sushi',
     name: 'Kuruma Ebi Imperial Prawn',
     japaneseName: '車海老',
     description:
@@ -410,14 +472,140 @@ export const FULL_MENU_ITEMS: FullMenuItem[] = [
     image: RESTAURANT_IMAGES.dishKurumaEbi,
     imageAlt: 'Poached vermilion-striped Kuruma Ebi tiger prawn nigiri served on matte black ceramic over pale hinoki wood',
   },
+
+  // Sashimi (3)
+  {
+    id: 'm7',
+    category: 'Sashimi',
+    name: 'Seasonal Sashimi Moriwase',
+    japaneseName: 'お造り盛り合わせ',
+    description:
+      'Chef’s daily selection of ruby akami, silky hamachi, sweet Hokkaido scallop, and sea bream chilled over crystal ice.',
+    ingredients: ['Bluefin akami', 'Yellowtail hamachi', 'Hokkaido hotate scallop', 'Red sea bream tai', 'Izu Hon-wasabi'],
+    origin: 'Toyosu Market',
+    price: '$78',
+    image: RESTAURANT_IMAGES.menuSashimi,
+    imageAlt: 'Seasonal sashimi moriwase platter over hand-chiseled ice inside a dark ceramic vessel with shiso blossoms',
+    featured: true,
+  },
+  {
+    id: 'm8',
+    category: 'Sashimi',
+    name: 'Hamachi & Yuzu Kosho Crudo',
+    japaneseName: '鰤の柚子胡椒カルパッチョ',
+    description:
+      'Winter yellowtail sashimi bathed in bright yuzu ponzu, accented with emerald yuzu kosho, serrano, and purple shiso.',
+    ingredients: ['Kagoshima yellowtail hamachi', 'Fresh yuzu ponzu', 'Emerald yuzu kosho', 'Thin serrano slice', 'Purple shiso blossom'],
+    origin: 'Kagoshima Bay',
+    price: '$34',
+    image: RESTAURANT_IMAGES.dishHamachiCrudo,
+    imageAlt: 'Silky yellowtail hamachi sashimi crudo in yuzu ponzu with emerald yuzu kosho and shiso blossom on matte black stoneware',
+  },
+  {
+    id: 'm9',
+    category: 'Sashimi',
+    name: 'Hirame Usuzukuri',
+    japaneseName: '平目の薄造り',
+    description:
+      'Translucent paper-thin slices of wild flounder arranged in a rosette with momiji oroshi radish, negi, and aged ponzu.',
+    ingredients: ['Wild Japanese flounder hirame', 'Momiji oroshi radish', 'Fine negi chives', 'Aged citrus ponzu'],
+    origin: 'Aomori Coast',
+    price: '$38',
+    image: RESTAURANT_IMAGES.dishHirameUsuzukuri,
+    imageAlt: 'Paper-thin hirame flounder usuzukuri sashimi rosette with ruby momiji oroshi and amber ponzu on obsidian plate',
+  },
+
+  // Signature Rolls (3)
   {
     id: 'm10',
-    category: 'Warm Plates',
+    category: 'Signature Rolls',
+    name: 'Unagi & Torched Toro Maki',
+    japaneseName: '鰻と炙りトロ巻き',
+    description:
+      'Charcoal-glazed eel and torched bluefin belly layered with crisp takuan, ripe avocado, and toasted black sesame.',
+    ingredients: ['Charcoal-grilled unagi', 'Torched toro belly', 'Pickled takuan', 'Ripe avocado', 'Ariake Sea nori'],
+    origin: 'Ariake Nori',
+    price: '$36',
+    image: RESTAURANT_IMAGES.menuRoll,
+    imageAlt: 'Precision-cut unagi and torched bluefin maki sushi roll plated on dark obsidian slate',
+  },
+  {
+    id: 'm11',
+    category: 'Signature Rolls',
+    name: 'Crispy Negitoro & Caviar Temaki',
+    japaneseName: 'ネギトロとキャビアの手巻き',
+    description:
+      'Crackling roasted nori cone cradling finely chopped bluefin toro, scallion rings, and glossy Kaluga caviar.',
+    ingredients: ['Chopped bluefin toro', 'Kaluga caviar', 'Flame-toasted Ariake nori', 'Micro negi scallions', 'Warm akazu shari'],
+    origin: 'Oma & Ariake',
+    price: '$38',
+    image: RESTAURANT_IMAGES.dishNegitoroTemaki,
+    imageAlt: 'Crisp Ariake nori hand roll temaki filled with chopped bluefin toro, scallions, and black caviar on dark cedar cradle',
+  },
+  {
+    id: 'm12',
+    category: 'Signature Rolls',
+    name: 'Torched Hotate & Yuzu Roll',
+    japaneseName: '炙り帆立と柚子のロール',
+    description:
+      'Six precision cuts of sweet Hokkaido scallop maki crowned with flame-torched hotate, yuzu zest, and flaky sea salt.',
+    ingredients: ['Hokkaido hotate scallop', 'Fresh yuzu zest', 'Flaky sea salt', 'Shiso leaf', 'Seasoned akazu shari'],
+    origin: 'Hokkaido',
+    price: '$34',
+    image: RESTAURANT_IMAGES.dishHotateRoll,
+    imageAlt: 'Six precision-cut Hokkaido scallop maki roll pieces crowned with torched scallop, yuzu zest, and gold leaf on dark slate',
+  },
+
+  // Otsumami (3)
+  {
+    id: 'm13',
+    category: 'Otsumami',
+    name: 'Kegani Hair Crab & Tosazu',
+    japaneseName: '毛蟹の土佐酢ジュレ',
+    description:
+      'Hand-picked Hokkaido horsehair crab chilled in dashi vinegar jelly with finger lime and chrysanthemum petals.',
+    ingredients: ['Hokkaido horsehair crab', 'Amber tosazu dashi jelly', 'Finger lime caviar', 'Chrysanthemum petals', 'Kyuri cucumber'],
+    origin: 'Hokkaido',
+    price: '$46',
+    image: RESTAURANT_IMAGES.dishKegani,
+    imageAlt: 'Hand-picked Hokkaido Kegani horsehair crab crowned with amber tosazu jelly, finger lime pearls, and chrysanthemum petals on dark stoneware',
+  },
+  {
+    id: 'm14',
+    category: 'Otsumami',
+    name: 'Steamed Awabi with Liver Sauce',
+    japaneseName: '蒸し鮑 肝ソース',
+    description:
+      'Six-hour sake-braised black abalone served warm with velvety kimo emulsion and a spoonful of warm shari.',
+    ingredients: ['Chiba black abalone', 'Junmai sake braise', 'Kimo liver emulsion', 'Warm akazu shari', 'Edible gold leaf'],
+    origin: 'Chiba',
+    price: '$58',
+    image: RESTAURANT_IMAGES.dishAwabi,
+    imageAlt: 'Thick sliced sake-steamed black awabi abalone glazed in olive-emerald liver emulsion beside warm akazu shari rice',
+  },
+  {
+    id: 'm15',
+    category: 'Otsumami',
+    name: 'Ankimo Monkfish Terrine',
+    japaneseName: 'あん肝旨煮',
+    description:
+      'Delicate monkfish liver gently poached in sweet soy and mirin, paired with grated Nara-zuke pickled melon.',
+    ingredients: ['Ibaraki monkfish liver', 'Aged soy & Hon-mirin', 'Nara-zuke pickled melon', 'Micro-shiso', 'Grated daikon'],
+    origin: 'Ibaraki',
+    price: '$32',
+    image: RESTAURANT_IMAGES.plateAnkimo,
+    imageAlt: 'Editorial illustration plate for Ankimo Monkfish Terrine poached in sweet soy and mirin',
+  },
+
+  // Warm Plates & Robata (4)
+  {
+    id: 'm16',
+    category: 'Warm Plates & Robata',
     name: 'A5 Miyazaki Wagyu Tataki',
     japaneseName: '宮崎牛炙りたたき',
     description:
       'Charcoal-seared Miyazaki ribeye cap with aged ponzu gelee, julienned negi, micro-shiso, and flaky salt.',
-    ingredients: ['A5 Miyazaki ribeye cap', 'Kishu binchotan ember', 'Aged yuzu ponzu gelee', 'Micro-shiso blossom', 'Julienne negi', 'Flaky sea salt'],
+    ingredients: ['A5 Miyazaki ribeye cap', 'Kishu binchotan ember', 'Aged yuzu ponzu gelee', 'Micro-shiso blossom', 'Flaky sea salt'],
     origin: 'Miyazaki',
     price: '$68',
     image: RESTAURANT_IMAGES.menuWagyu,
@@ -425,60 +613,90 @@ export const FULL_MENU_ITEMS: FullMenuItem[] = [
     featured: true,
   },
   {
-    id: 'm11',
-    category: 'Warm Plates',
-    name: 'Black Truffle Duck Ramen',
-    japaneseName: '黒トリュフ鴨だし拉麺',
-    description:
-      'Handmade noodles in clear duck and kombu dashi with roasted breast, ajitsuke egg, and shaved black truffle.',
-    ingredients: ['Smoked duck breast', 'Black winter truffle', 'Rishiri kombu dashi', 'Marinated ajitsuke egg', 'Handmade wheat noodles', 'White negi'],
-    origin: 'Kyoto Style',
-    price: '$38',
-    image: RESTAURANT_IMAGES.menuRamen,
-    imageAlt: 'Clear amber truffle duck dashi ramen with handmade noodles, duck slices, jammy egg, and shaved black truffle',
-  },
-  {
-    id: 'm12',
-    category: 'Warm Plates',
+    id: 'm17',
+    category: 'Warm Plates & Robata',
     name: 'Matsutake Dobin Mushi',
     japaneseName: '松茸土瓶蒸し',
     description:
       'Fragrant pine mushroom, pike conger, and ginkgo steamed tableside in translucent ichiban dashi.',
-    ingredients: ['Kyoto matsutake mushroom', 'Pike conger hamo', 'Ginkgo nuts', 'Ichiban bonito dashi', 'Sudachi citrus', 'Mitsuba herb'],
+    ingredients: ['Kyoto matsutake mushroom', 'Pike conger hamo', 'Ginkgo nuts', 'Ichiban bonito dashi', 'Sudachi citrus'],
     origin: 'Kyoto Hills',
     price: '$44',
     image: RESTAURANT_IMAGES.dishMatsutake,
     imageAlt: 'Steaming earthenware teapot and golden broth cup of Matsutake Dobin Mushi with pine mushroom and ginkgo nut',
   },
   {
-    id: 'm13',
-    category: 'Sake & Tea',
-    name: 'Sake Sommelier Flight (5 Pours)',
-    japaneseName: '日本酒ペアリング五種',
+    id: 'm18',
+    category: 'Warm Plates & Robata',
+    name: 'Gindara Saikyo Yaki',
+    japaneseName: '銀鱈西京焼き',
     description:
-      'Curated progression featuring small-batch Junmai Daiginjo, aged koshu, and unfiltered seasonal nama releases.',
-    ingredients: ['Junmai Daiginjo selection', 'Vintage aged koshu', 'Unfiltered nama seasonal', 'Chilled Edo Kiriko service'],
-    origin: 'Niigata to Yamaguchi',
-    price: '$110',
-    image: RESTAURANT_IMAGES.gallerySake,
-    imageAlt: 'Artisan hand pouring chilled sake from smoked glass tokkuri into cut blue Edo Kiriko ochoko cup',
+      'Black cod marinated 72 hours in sweet Kyoto Saikyo white miso, roasted until glossy and served with pickled hajikami ginger.',
+    ingredients: ['Alaskan black cod', 'Kyoto Saikyo white miso', 'Hon-mirin glaze', 'Pickled hajikami ginger', 'Micro shiso'],
+    origin: 'Kyoto Miso Cure',
+    price: '$48',
+    image: RESTAURANT_IMAGES.dishGindaraCod,
+    imageAlt: 'Caramelized miso-glazed black cod gindara saikyo yaki on matte charcoal stoneware with pickled hajikami ginger stem',
   },
   {
-    id: 'm14',
-    category: 'Sake & Tea',
-    name: 'Single-Estate Gyokuro Tea Pairing',
-    japaneseName: '宇治玉露ペアリング',
+    id: 'm19',
+    category: 'Warm Plates & Robata',
+    name: 'Binchotan A5 Wagyu Kushiyaki',
+    japaneseName: '和牛備長炭串焼き',
     description:
-      'Five slow-infused teas spanning Uji gyokuro, roasted Kyoto kukicha, and cold-brewed yuzu sencha.',
-    ingredients: ['Shade-grown Uji gyokuro', 'Roasted Kyoto kukicha', 'Cold-brew yuzu sencha', 'Spring water slow infusion'],
-    origin: 'Uji, Kyoto',
-    price: '$75',
-    image: RESTAURANT_IMAGES.plateGyokuro,
-    imageAlt: 'Editorial illustration plate depicting a minimalist Kyoto kyusu teapot for the Single-Estate Gyokuro Tea Pairing',
+      'Two skewers of marbled A5 Miyazaki beef grilled over white Kishu oak charcoal with blistered shishito and flaky sea salt.',
+    ingredients: ['A5 Miyazaki striploin', 'White Kishu binchotan', 'Charred shishito pepper', 'Flaky sea salt', 'Aged tare brush'],
+    origin: 'Miyazaki Robata',
+    price: '$52',
+    image: RESTAURANT_IMAGES.dishWagyuKushiyaki,
+    imageAlt: 'Two binchotan-grilled A5 wagyu kushiyaki skewers with charred shishito pepper and flaky sea salt on dark stoneware',
+  },
+
+  // Ramen & Rice Bowls (3)
+  {
+    id: 'm20',
+    category: 'Ramen & Rice Bowls',
+    name: 'Black Truffle Duck Ramen',
+    japaneseName: '黒トリュフ鴨だし拉麺',
+    description:
+      'Handmade noodles in clear duck and kombu dashi with roasted breast, ajitsuke egg, and shaved black truffle.',
+    ingredients: ['Smoked duck breast', 'Black winter truffle', 'Rishiri kombu dashi', 'Marinated ajitsuke egg', 'Handmade wheat noodles'],
+    origin: 'Kyoto Style',
+    price: '$38',
+    image: RESTAURANT_IMAGES.menuRamen,
+    imageAlt: 'Clear amber truffle duck dashi ramen with handmade noodles, duck slices, jammy egg, and shaved black truffle',
   },
   {
-    id: 'm15',
-    category: 'Dessert',
+    id: 'm21',
+    category: 'Ramen & Rice Bowls',
+    name: 'Unagi Kabayaki & Sansho Don',
+    japaneseName: 'うな重・山椒仕立て',
+    description:
+      'Charcoal-grilled eel lacquered in aged tare soy over steaming Koshihikari rice, dusted with aromatic emerald sansho pepper.',
+    ingredients: ['Charcoal-grilled unagi', 'Aged tare glaze', 'Koshihikari short-grain rice', 'Ground emerald sansho', 'Fine negi'],
+    origin: 'Shizuoka Style',
+    price: '$46',
+    image: RESTAURANT_IMAGES.dishUnagiDonburi,
+    imageAlt: 'Glossy charcoal-grilled unagi kabayaki fillets over steaming rice in black-and-burgundy lacquer donburi bowl',
+  },
+  {
+    id: 'm22',
+    category: 'Ramen & Rice Bowls',
+    name: 'Yuzu Shio Scallop Ramen',
+    japaneseName: '柚子塩帆立拉麺',
+    description:
+      'Delicate clear sea-salt dashi infused with Kochi yuzu, crowned with seared Hokkaido scallops, menma, and thin wheat noodles.',
+    ingredients: ['Seared Hokkaido scallops', 'Kochi yuzu peel', 'Clear sea-salt dashi', 'Seasoned bamboo menma', 'Fine wheat noodles'],
+    origin: 'Hokkaido & Kochi',
+    price: '$34',
+    image: RESTAURANT_IMAGES.dishYuzuRamen,
+    imageAlt: 'Golden clear yuzu shio ramen topped with seared Hokkaido scallops, bamboo menma, and fresh yuzu peel in matte black bowl',
+  },
+
+  // Desserts (3)
+  {
+    id: 'm23',
+    category: 'Desserts',
     name: 'Uji Matcha Mille-Crepe',
     japaneseName: '宇治抹茶と黒胡麻の菓子',
     description:
@@ -491,8 +709,8 @@ export const FULL_MENU_ITEMS: FullMenuItem[] = [
     featured: true,
   },
   {
-    id: 'm16',
-    category: 'Dessert',
+    id: 'm24',
+    category: 'Desserts',
     name: 'Ceremonial Matcha & Wagashi',
     japaneseName: 'お薄と季節の生菓子',
     description:
@@ -502,6 +720,47 @@ export const FULL_MENU_ITEMS: FullMenuItem[] = [
     price: '$22',
     image: RESTAURANT_IMAGES.galleryMatcha,
     imageAlt: 'Freshly whisked Uji matcha inside a matte black Raku bowl beside bamboo whisk and burgundy sweet box',
+  },
+  {
+    id: 'm25',
+    category: 'Desserts',
+    name: 'Yuzu Sorbet & Black Sesame Monaka',
+    japaneseName: '柚子ソルベと黒胡麻最中',
+    description:
+      'Crisp golden rice wafer shell filled with bright Kochi yuzu sorbet, velvety black sesame cream, and Okinawa kuromitsu syrup.',
+    ingredients: ['Kochi yuzu sorbet', 'Black sesame cream', 'Artisanal monaka wafer', 'Okinawa kuromitsu syrup', 'Grated yuzu zest'],
+    origin: 'Kochi & Kyoto',
+    price: '$22',
+    image: RESTAURANT_IMAGES.dishYuzuMonaka,
+    imageAlt: 'Crisp golden monaka wafer filled with pale yuzu sorbet, dark black sesame cream, and kuromitsu syrup droplets on obsidian stoneware',
+  },
+
+  // Sake & Tea (2)
+  {
+    id: 'm26',
+    category: 'Sake & Tea',
+    name: 'Sake Sommelier Flight (5 Pours)',
+    japaneseName: '日本酒ペアリング五種',
+    description:
+      'Curated progression featuring small-batch Junmai Daiginjo, aged koshu, and unfiltered seasonal nama releases.',
+    ingredients: ['Junmai Daiginjo selection', 'Vintage aged koshu', 'Unfiltered nama seasonal', 'Chilled Edo Kiriko service'],
+    origin: 'Niigata to Yamaguchi',
+    price: '$110',
+    image: RESTAURANT_IMAGES.gallerySake,
+    imageAlt: 'Artisan hand pouring chilled sake from smoked glass tokkuri into cut blue Edo Kiriko ochoko cup',
+  },
+  {
+    id: 'm27',
+    category: 'Sake & Tea',
+    name: 'Single-Estate Gyokuro Tea Pairing',
+    japaneseName: '宇治玉露ペアリング',
+    description:
+      'Five slow-infused teas spanning Uji gyokuro, roasted Kyoto kukicha, and cold-brewed yuzu sencha.',
+    ingredients: ['Shade-grown Uji gyokuro', 'Roasted Kyoto kukicha', 'Cold-brew yuzu sencha', 'Spring water slow infusion'],
+    origin: 'Uji, Kyoto',
+    price: '$75',
+    image: RESTAURANT_IMAGES.plateGyokuro,
+    imageAlt: 'Editorial illustration plate depicting a minimalist Kyoto kyusu teapot for the Single-Estate Gyokuro Tea Pairing',
   },
 ];
 
