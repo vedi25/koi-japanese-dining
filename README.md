@@ -1,83 +1,251 @@
-# KŌI — Japanese Dining
+# KŌI — Japanese Dining 🍣
 
-A fictional luxury Japanese omakase restaurant website concept designed and engineered as a portfolio showcase. It explores editorial typography, restrained Japanese visual language, cinematic scroll choreography, and tactile pointer interactions across a dark charcoal (`#0E0D0C`), warm ivory (`#F3EDE4`), muted burgundy (`#6E2431`), and subtle gold (`#C5A267`) palette.
+A cinematic luxury Japanese dining website concept, designed and developed as a portfolio showcase. KŌI explores the intersection of premium visual design, frontend engineering, interactive storytelling, and motion design to create an immersive digital dining experience.
 
-> **Disclaimer:** KŌI — Japanese Dining is a **fictional restaurant concept**. All restaurant addresses, phone numbers, email addresses, WhatsApp links, social handles, and reservation submissions are **demo placeholders** for portfolio preview only. No live reservation backend is connected and no booking is submitted or confirmed.
+**Live Website:** https://koi-japanese-dining.vercel.app/
 
-## Live Demo
+---
 
-- **Vercel Deployment:** https://koi-japanese-dining.vercel.app/
+## About the Project
+
+KŌI is a fictional luxury Japanese omakase restaurant website concept inspired by Japanese craftsmanship, contemporary fine dining, and editorial design.
+
+The website combines elegant typography, atmospheric photography, interactive food menus, cinematic scroll animations, and subtle pointer interactions to create a refined digital experience.
+
+The visual identity is built around a dark charcoal, warm ivory, muted burgundy, and subtle gold palette.
+
+### Design Palette
+
+| Colour | Hex Code |
+|---|---|
+| Dark Charcoal | `#0E0D0C` |
+| Warm Ivory | `#F3EDE4` |
+| Muted Burgundy | `#6E2431` |
+| Subtle Gold | `#C5A267` |
+
+> **Disclaimer:** KŌI — Japanese Dining is a fictional restaurant concept created for portfolio and demonstration purposes. All restaurant addresses, phone numbers, email addresses, WhatsApp links, social handles, and reservation details are demo placeholders. No live reservation backend is connected, and no booking is submitted or confirmed.
+
+---
 
 ## Key Features
 
-- **Cinematic Hero Experience:** Layered background photography with scroll parallax, gentle mouse-driven micro-parallax, a warm golden spotlight following fine pointers, staggered masked headline reveals, an animated *Explore Menu* highlight, and a floating sake photography card with spring 3D tilt and a slow gold border reflection.
-- **Editorial Storytelling & Philosophy:** Two-column craftsmanship feature with clip-path image reveal, ambient warm lighting sheen, drifting Japanese calligraphy accents (`心`), and atelier metrics.
-- **Interactive Seasonal Menu & Full Visual Drawer:** Category-filtered 15-dish showcase (`All`, `Nigiri & Sushi`, `Sashimi`, `Signature Rolls`, `Otsumami`, `Warm Plates & Robata`, `Ramen & Rice Bowls`, `Desserts`) plus a slide-over 27-dish visual menu drawer (including `Sake & Tea` pairings), each card featuring spring 3D tilt, cursor-following soft spotlight, layered image motion, and a keyboard-accessible dish detail modal.
-- **Chef's Specials & 18-Course Omakase Centerpiece:** Alternating feature spreads with directional clip-path reveals, provenance details, and course progression breakdown.
-- **Curated Photography Exhibition Gallery:** Asymmetrical alternating-parallax masonry grid with per-plate spring 3D tilt, warm golden cursor reflections, architectural corner ticks, subtle Japanese plate marks (`間`, `酒`, `技`, `室`, `茶`), hover editorial captions, and a fullscreen directional lightbox with Escape and arrow-key navigation plus a clickable plate index rail.
-- **Horizontal Experience Showcase:** Snap-scrolling storytelling sequence with a live scroll-linked progress rail, chapter selector (`01`–`05`), and private dining details.
-- **Demo Reservation Inquiry Flow:** Client-side validated form with clear non-confirmed inquiry drafts and demo WhatsApp message preview generation.
-- **Custom Pointer & Motion System:** Spring-based outer ring and central dot cursor with contextual labels (`VIEW`, `EXPLORE`, `DISCOVER`), magnetic CTAs, CSS-animated floating gold dust motes (18 desktop / 10 mobile), and scroll-drawn sumi-e ink brush section transitions.
-- **Accessibility & Performance Safeguards:** Skip-to-content link, semantic ARIA roles/labels, keyboard-accessible modals and drawers, `prefers-reduced-motion` support via both Framer Motion `MotionConfig` and CSS media queries, automatic fine-pointer gating for mouse effects, native cursors preserved on all form fields, and lazy-loaded below-the-fold photography.
+### 1. Cinematic Homepage
+- Layered hero photography with scroll-based parallax.
+- Mouse-responsive micro-parallax and warm golden spotlight effects.
+- Animated headline reveals and interactive CTA highlights.
+- Floating photography card with spring-based 3D tilt.
+- Cinematic introductory loading experience.
+
+### 2. Editorial Storytelling
+- Japanese-inspired visual language and editorial typography.
+- Animated image reveals and ambient lighting effects.
+- Japanese calligraphy-inspired accents.
+- Interactive section transitions and fine-line dividers.
+
+### 3. Interactive Seasonal Menu
+- 16 curated seasonal dishes.
+- Category-based menu filtering.
+- Dedicated dish photography.
+- Interactive food cards with motion effects.
+- Dish detail modal with ingredients and descriptions.
+
+### 4. Full Visual Menu
+- 27 dishes across multiple menu categories.
+- Nigiri & Sushi.
+- Sashimi.
+- Signature Rolls.
+- Otsumami.
+- Warm Plates & Robata.
+- Ramen & Rice Bowls.
+- Desserts.
+- Sake & Tea pairings.
+
+### 5. Chef's Specials & Omakase
+- Dedicated chef's specials section.
+- 18-course omakase experience concept.
+- Food photography and provenance details.
+- Editorial layouts and animated transitions.
+
+### 6. Interactive Photography Gallery
+- Asymmetrical masonry-style gallery layout.
+- Parallax photography effects.
+- Interactive image hover animations.
+- Fullscreen lightbox.
+- Keyboard navigation using Escape and arrow keys.
+
+### 7. Immersive Dining Experience
+- Horizontal scrolling experience showcase.
+- Scroll-linked progress indicator.
+- Chapter navigation.
+- Private dining experience presentation.
+
+### 8. Demo Reservation Interface
+- Client-side form validation.
+- Demo reservation inquiry flow.
+- WhatsApp message preview generation.
+- Clear indication that reservations are not actually submitted or confirmed.
+
+### 9. Advanced Motion & Interaction
+- Custom animated pointer for supported devices.
+- Magnetic CTA interactions.
+- Floating gold particle animations.
+- Scroll-drawn Japanese sumi-e-inspired brush transitions.
+- Spring-based card interactions.
+- Smooth section transitions.
+
+### 10. Accessibility & Performance
+- Responsive layouts for desktop and mobile.
+- Keyboard-accessible interactive elements.
+- Semantic HTML and ARIA labels.
+- Skip-to-content navigation.
+- Reduced-motion support.
+- Lazy-loaded photography.
+- Fine-pointer detection for mouse-specific effects.
+
+---
 
 ## Technology Stack
 
-- **Framework:** React 19 + TypeScript
-- **Build Tool:** Vite 8 (`vite.config.ts` copies `src/assets` into `dist/src/assets` on build so local image paths resolve in production)
-- **Styling:** Tailwind CSS v4 (`@tailwindcss/vite`)
-- **Animation:** Framer Motion 15
-- **Icons:** Lucide React
-- **Typography:** Cormorant Garamond, DM Sans, and Noto Serif JP (Google Fonts)
+| Technology | Purpose |
+|---|---|
+| React 19 | Frontend framework |
+| TypeScript | Type-safe development |
+| Vite 8 | Build tool and development server |
+| Tailwind CSS v4 | Styling |
+| Framer Motion 15 | Animations and interactions |
+| Lucide React | Icons |
+| Google Fonts | Typography |
+| Vercel | Deployment and hosting |
+| Git & GitHub | Version control |
 
-## Getting Started
-
-### Prerequisites
-
-- Node.js 18+ (20+ recommended)
-- npm 9+
-
-### Installation
-
-```bash
-git clone <your-repository-url>
-cd koi-japanese-dining
-npm install
-```
-
-### Development Commands
-
-```bash
-# Start the local development server (port 3000)
-npm run dev
-
-# Type-check the project with TypeScript
-npm run lint
-
-# Build the production bundle into dist/
-npm run build
-
-# Preview the production build locally
-npm run preview
-
-# Remove generated build artifacts
-npm run clean
-```
+---
 
 ## Project Structure
 
 ```text
-├── index.html                  # Document metadata, OpenGraph/Twitter tags, JSON-LD, fonts
-├── package.json                # Project manifest (koi-japanese-dining)
-├── vite.config.ts              # Vite build config + unbundled src/assets copy plugin
+koi-japanese-dining/
+│
+├── index.html
+├── package.json
+├── vite.config.ts
+│
 └── src/
-    ├── App.tsx                 # Root shell, MotionConfig, section wiring, active observer
-    ├── index.css               # Tailwind v4 theme tokens, button sweeps, keyframes, cursor rules
+    ├── App.tsx
+    ├── index.css
+    │
     ├── data/
-    │   └── restaurant.ts       # Demo restaurant copy, menu items, gallery & image manifest
-    ├── assets/images/          # 29 bespoke food/interior JPEGs + 2 SVG monograph plates
-    └── components/             # Modular sections, interactive cards, cursor, modals & drawers
+    │   └── restaurant.ts
+    │
+    ├── assets/
+    │   └── images/
+    │
+    └── components/
+        ├── Navbar
+        ├── HeroSection
+        ├── PhilosophySection
+        ├── MenuSection
+        ├── FullMenuDrawer
+        ├── GallerySection
+        ├── ReservationSection
+        ├── Footer
+        └── ...
 ```
 
-## Credits & Notice
+---
 
-Created as a fictional hospitality design & frontend engineering showcase. Replace all placeholder contact information, WhatsApp number, social links, and map details in `src/data/restaurant.ts` before adapting for any real venue.
+## Getting Started
+
+To run this project locally, follow these steps.
+
+### Prerequisites
+
+Make sure you have the following installed:
+
+- Node.js 20 or later recommended.
+- npm 9 or later.
+- Git.
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/vedi25/koi-japanese-dining.git
+```
+
+### 2. Navigate to the Project Folder
+
+```bash
+cd koi-japanese-dining
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the Development Server
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal to view the website.
+
+### 5. Build for Production
+
+```bash
+npm run build
+```
+
+### 6. Preview the Production Build
+
+```bash
+npm run preview
+```
+
+### 7. Type-check the Project
+
+```bash
+npm run lint
+```
+
+---
+
+## Live Deployment
+
+The website is deployed using Vercel.
+
+**Live Demo:** https://koi-japanese-dining.vercel.app/
+
+---
+
+## Project Highlights
+
+- Created a complete multi-section restaurant website concept.
+- Explored cinematic web design and interactive frontend experiences.
+- Implemented advanced animations and scroll-based interactions.
+- Developed interactive seasonal and full-menu experiences.
+- Used AI-assisted development as part of the design and implementation workflow.
+- Managed source code through GitHub and deployed the project using Vercel.
+
+---
+
+## Credits & Disclaimer
+
+Created as a fictional hospitality design and frontend engineering showcase.
+
+KŌI is not an operating restaurant. All restaurant information and customer interaction features are placeholders for demonstration purposes.
+
+Before adapting this project for a real restaurant, replace the demo contact information, social links, map details, menu information, and reservation flow in the project source code.
+
+---
+
+## Connect
+
+- **GitHub:** https://github.com/vedi25
+- **Portfolio:** Coming soon
+- **LinkedIn:** Add your LinkedIn profile URL here
+
+---
+
+*Designed with a passion for creative technology, immersive digital experiences, and modern web development.*
