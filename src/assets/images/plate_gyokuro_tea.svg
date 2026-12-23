@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Single-Estate Gyokuro Tea Pairing editorial illustration">
+  <defs>
+    <radialGradient id="teaGlow" cx="50%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#2D4A3A" stop-opacity="0.34"/>
+      <stop offset="56%" stop-color="#151714" stop-opacity="0.94"/>
+      <stop offset="100%" stop-color="#0E0D0C" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="goldRule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C5A267" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#C5A267" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#C5A267" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#teaGlow)"/>
+  <rect x="34" y="34" width="732" height="532" fill="none" stroke="#C5A267" stroke-opacity="0.22" stroke-width="1"/>
+  <rect x="46" y="46" width="708" height="508" fill="none" stroke="#F3EDE4" stroke-opacity="0.06" stroke-width="1"/>
+
+  <!-- Tray horizon -->
+  <line x1="205" y1="364" x2="595" y2="364" stroke="#C5A267" stroke-opacity="0.35" stroke-width="1.2"/>
+
+  <!-- Minimal Kyoto kyusu teapot -->
+  <g stroke="#C5A267" stroke-opacity="0.72" stroke-width="1.35" fill="#111210">
+    <!-- Body -->
+    <path d="M292 292 C292 252, 344 236, 386 236 C428 236, 474 256, 474 294 C474 334, 434 358, 384 358 C332 358, 292 334, 292 292 Z"/>
+    <!-- Lid & finial -->
+    <path d="M332 246 C348 232, 418 232, 434 246" fill="none"/>
+    <ellipse cx="383" cy="231" rx="14" ry="6"/>
+    <!-- Spout -->
+    <path d="M466 284 C494 278, 514 268, 532 258" fill="none"/>
+    <path d="M472 300 C496 294, 514 282, 532 268" fill="none"/>
+    <!-- Side handle -->
+    <path d="M296 294 L224 278 C216 276, 214 264, 224 262 L298 276" fill="#141311"/>
+  </g>
+
+  <!-- Small teacup -->
+  <g stroke="#C5A267" stroke-opacity="0.6" stroke-width="1.25" fill="#131512">
+    <path d="M518 322 L572 322 L566 352 C564 360, 526 360, 524 352 Z"/>
+    <ellipse cx="545" cy="322" rx="27" ry="6" fill="#2A4434" fill-opacity="0.55"/>
+  </g>
+
+  <!-- Delicate rising steam -->
+  <path d="M362 212 C356 196, 370 186, 364 170" fill="none" stroke="#F3EDE4" stroke-opacity="0.28" stroke-width="1"/>
+  <path d="M388 206 C394 188, 380 178, 388 162" fill="none" stroke="#F3EDE4" stroke-opacity="0.22" stroke-width="1"/>
+  <path d="M545 304 C540 290, 550 282, 546 268" fill="none" stroke="#F3EDE4" stroke-opacity="0.24" stroke-width="1"/>
+
+  <line x1="250" y1="436" x2="550" y2="436" stroke="url(#goldRule)" stroke-width="1"/>
+  <text x="400" y="138" text-anchor="middle" fill="#C5A267" fill-opacity="0.85" font-family="Georgia, serif" font-size="14" letter-spacing="6">TEA PAIRING · UJI, KYOTO</text>
+  <text x="400" y="486" text-anchor="middle" fill="#F3EDE4" fill-opacity="0.9" font-family="serif" font-size="34" letter-spacing="10">宇治玉露五種</text>
+  <text x="400" y="518" text-anchor="middle" fill="#B4ABA0" font-family="sans-serif" font-size="12" letter-spacing="3.5">SINGLE-ESTATE GYOKURO FLIGHT</text>
+</svg>

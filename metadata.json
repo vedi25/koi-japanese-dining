@@ -1,0 +1,6 @@
+{
+  "name": "KŌI — Japanese Dining",
+  "description": "An intimate Edomae omakase sanctuary offering seasonal sushi, aged bluefin, and artisanal sake pairing in a serene architectural setting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

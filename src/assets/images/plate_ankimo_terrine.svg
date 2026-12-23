@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Ankimo Monkfish Terrine editorial illustration">
+  <defs>
+    <radialGradient id="ankimoGlow" cx="50%" cy="46%" r="55%">
+      <stop offset="0%" stop-color="#6E2431" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#1E1816" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0E0D0C" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C5A267" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#C5A267" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#C5A267" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="terrineFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C9A07E" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#6E2431" stop-opacity="0.22"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#ankimoGlow)"/>
+  <rect x="34" y="34" width="732" height="532" fill="none" stroke="#C5A267" stroke-opacity="0.22" stroke-width="1"/>
+  <rect x="46" y="46" width="708" height="508" fill="none" stroke="#F3EDE4" stroke-opacity="0.06" stroke-width="1"/>
+
+  <!-- Subtle ceramic plate rings -->
+  <ellipse cx="400" cy="316" rx="220" ry="74" fill="none" stroke="#C5A267" stroke-opacity="0.22" stroke-width="1"/>
+  <ellipse cx="400" cy="316" rx="188" ry="56" fill="#141110" stroke="#F3EDE4" stroke-opacity="0.14" stroke-width="1"/>
+
+  <!-- Delicate slices of ankimo terrine -->
+  <g stroke="#C5A267" stroke-opacity="0.62" stroke-width="1.2" fill="url(#terrineFill)">
+    <ellipse cx="342" cy="306" rx="44" ry="22" transform="rotate(-12 342 306)"/>
+    <ellipse cx="394" cy="296" rx="48" ry="24" transform="rotate(-4 394 296)"/>
+    <ellipse cx="448" cy="302" rx="46" ry="23" transform="rotate(6 448 302)"/>
+  </g>
+  <!-- Garnish curls -->
+  <path d="M388 264 C394 252, 412 250, 418 262" fill="none" stroke="#D6B984" stroke-opacity="0.7" stroke-width="1.2"/>
+  <path d="M402 270 C410 258, 424 260, 428 272" fill="none" stroke="#D6B984" stroke-opacity="0.55" stroke-width="1"/>
+  <circle cx="370" cy="284" r="2.2" fill="#C5A267" opacity="0.7"/>
+  <circle cx="436" cy="288" r="1.8" fill="#C5A267" opacity="0.55"/>
+
+  <!-- Horizontal rule and quiet kanji label -->
+  <line x1="250" y1="436" x2="550" y2="436" stroke="url(#goldLine)" stroke-width="1"/>
+  <text x="400" y="156" text-anchor="middle" fill="#C5A267" fill-opacity="0.85" font-family="Georgia, serif" font-size="14" letter-spacing="6">OTSUMAMI · IBARAKI</text>
+  <text x="400" y="486" text-anchor="middle" fill="#F3EDE4" fill-opacity="0.9" font-family="serif" font-size="34" letter-spacing="10">あん肝旨煮</text>
+  <text x="400" y="518" text-anchor="middle" fill="#B4ABA0" font-family="sans-serif" font-size="12" letter-spacing="3.5">POACHED MONKFISH LIVER TERRINE</text>
+</svg>
