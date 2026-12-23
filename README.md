@@ -6,7 +6,7 @@ A fictional luxury Japanese omakase restaurant website concept designed and engi
 
 ## Live Demo
 
-- **Vercel Deployment:** `Add your deployed Vercel URL here` *(no Vercel URL was found in this repository during audit)*
+- **Vercel Deployment:** https://koi-japanese-dining.vercel.app/
 
 ## Key Features
 
