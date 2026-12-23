@@ -30,8 +30,8 @@ export function Footer({ onNavigate }: FooterProps) {
               {RESTAURANT_INFO.subtitle}
             </p>
             <p className="mt-5 text-sm leading-[1.7] max-w-xs">
-              An intimate ten-seat sanctuary celebrating seasonal Edomae sushi, aged
-              bluefin, and artisanal sake pairings.
+              A fictional restaurant website concept celebrating seasonal Edomae
+              sushi, architectural dining, and refined web craftsmanship.
             </p>
           </div>
 
@@ -39,17 +39,18 @@ export function Footer({ onNavigate }: FooterProps) {
           <div className="md:col-span-4 space-y-5">
             <div>
               <h3 className="font-serif text-lg text-[#F3EDE4] font-normal mb-2">
-                Location
+                Location <span className="font-sans text-[11px] tracking-[0.08em] text-[#B4ABA0]/70">(Demo)</span>
               </h3>
               <p className="text-sm leading-relaxed">{RESTAURANT_INFO.address}</p>
             </div>
             <div>
               <h3 className="font-serif text-lg text-[#F3EDE4] font-normal mb-2">
-                Contact
+                Contact <span className="font-sans text-[11px] tracking-[0.08em] text-[#B4ABA0]/70">(Demo)</span>
               </h3>
               <p className="text-sm tabular-nums">{RESTAURANT_INFO.phoneDisplay}</p>
               <a
                 href={`mailto:${RESTAURANT_INFO.email}`}
+                title="Demo placeholder email address"
                 className="text-sm hover:text-[#F3EDE4] transition-colors"
               >
                 {RESTAURANT_INFO.email}
@@ -109,15 +110,21 @@ export function Footer({ onNavigate }: FooterProps) {
 
         {/* Bottom Legal & Instagram */}
         <div className="pt-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-xs">
-          <p>© {new Date().getFullYear()} KŌI Japanese Dining. All rights reserved.</p>
+          <div className="space-y-1">
+            <p>© {new Date().getFullYear()} KŌI Japanese Dining — Fictional Portfolio Concept.</p>
+            <p className="text-[#B4ABA0]/70">
+              All addresses, phone numbers, email, WhatsApp, and social handles shown are demo placeholders.
+            </p>
+          </div>
           <a
             href={RESTAURANT_INFO.instagramUrl}
             target="_blank"
             rel="noopener noreferrer"
+            title="Demo placeholder Instagram handle"
             className="inline-flex items-center gap-2 text-[#F3EDE4]/85 hover:text-[#C5A267] transition-colors self-start sm:self-auto"
           >
             <Instagram className="w-4 h-4 stroke-[1.5]" aria-hidden="true" />
-            <span>@koidining</span>
+            <span>@koidining (demo)</span>
           </a>
         </div>
       </div>

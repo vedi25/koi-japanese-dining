@@ -169,7 +169,7 @@ export function CustomCursor() {
   const ringScale = cursor.pressed ? (isLabel ? 0.92 : 0.84) : 1;
 
   return (
-    <div aria-hidden="true" className="pointer-events-none fixed inset-0 z-[70]">
+    <div aria-hidden="true" className="pointer-events-none fixed inset-0 z-[90]">
       {/* Trailing Outer Gold & Ivory Ring / Contextual Label Badge */}
       <motion.div
         style={{

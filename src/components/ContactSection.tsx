@@ -44,7 +44,7 @@ export function ContactSection() {
                 <div className="flex items-start gap-4 pb-5 border-b border-[#F3EDE4]/10">
                   <MapPin className="w-4 h-4 text-[#C5A267] mt-1 shrink-0 stroke-[1.5]" aria-hidden="true" />
                   <div>
-                    <p className="text-xs tracking-[0.14em] text-[#B4ABA0]">Address (Placeholder)</p>
+                    <p className="text-xs tracking-[0.14em] text-[#B4ABA0]">Address (Demo Placeholder)</p>
                     <p className="mt-1 text-sm text-[#F3EDE4] leading-relaxed">
                       {RESTAURANT_INFO.address}
                     </p>
@@ -54,7 +54,7 @@ export function ContactSection() {
                 <div className="flex items-start gap-4 pb-5 border-b border-[#F3EDE4]/10">
                   <Phone className="w-4 h-4 text-[#C5A267] mt-1 shrink-0 stroke-[1.5]" aria-hidden="true" />
                   <div>
-                    <p className="text-xs tracking-[0.14em] text-[#B4ABA0]">Telephone (Placeholder)</p>
+                    <p className="text-xs tracking-[0.14em] text-[#B4ABA0]">Telephone (Demo Placeholder)</p>
                     <p className="mt-1 text-sm text-[#F3EDE4] tabular-nums">
                       {RESTAURANT_INFO.phoneDisplay}
                     </p>
@@ -64,9 +64,10 @@ export function ContactSection() {
                 <div className="flex items-start gap-4 pb-5 border-b border-[#F3EDE4]/10">
                   <Mail className="w-4 h-4 text-[#C5A267] mt-1 shrink-0 stroke-[1.5]" aria-hidden="true" />
                   <div>
-                    <p className="text-xs tracking-[0.14em] text-[#B4ABA0]">Email</p>
+                    <p className="text-xs tracking-[0.14em] text-[#B4ABA0]">Email (Demo Placeholder)</p>
                     <a
                       href={`mailto:${RESTAURANT_INFO.email}`}
+                      title="Demo placeholder email address"
                       className="mt-1 block text-sm text-[#F3EDE4] hover:text-[#C5A267] transition-colors"
                     >
                       {RESTAURANT_INFO.email}
@@ -77,14 +78,15 @@ export function ContactSection() {
                 <div className="flex items-start gap-4">
                   <Instagram className="w-4 h-4 text-[#C5A267] mt-1 shrink-0 stroke-[1.5]" aria-hidden="true" />
                   <div>
-                    <p className="text-xs tracking-[0.14em] text-[#B4ABA0]">Instagram</p>
+                    <p className="text-xs tracking-[0.14em] text-[#B4ABA0]">Instagram (Demo Placeholder)</p>
                     <a
                       href={RESTAURANT_INFO.instagramUrl}
                       target="_blank"
                       rel="noopener noreferrer"
+                      title="Demo placeholder Instagram handle"
                       className="mt-1 inline-flex items-center gap-1.5 text-sm text-[#F3EDE4] hover:text-[#C5A267] transition-colors"
                     >
-                      <span>{RESTAURANT_INFO.instagramHandle}</span>
+                      <span>{RESTAURANT_INFO.instagramHandle} (demo)</span>
                       <ExternalLink className="w-3.5 h-3.5 stroke-[1.5]" aria-hidden="true" />
                     </a>
                   </div>
@@ -119,7 +121,7 @@ export function ContactSection() {
               {/* Top Corner Map Label */}
               <div className="relative z-10 flex items-center justify-between gap-4">
                 <span className="text-xs tracking-[0.16em] text-[#C5A267]">
-                  Map Preview Placeholder
+                  Fictional Location · Map Preview Placeholder
                 </span>
                 <span className="text-xs text-[#B4ABA0] tabular-nums">
                   {RESTAURANT_INFO.coordinates}

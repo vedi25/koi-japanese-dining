@@ -5,6 +5,7 @@
 
 import { useCallback, useEffect, useState } from 'react';
 import { MotionConfig } from 'framer-motion';
+import { Analytics } from '@vercel/analytics/react';
 import { AtmosphericParticles } from './components/AtmosphericParticles';
 import { BackToTopButton } from './components/BackToTopButton';
 import { ChefsSpecialsSection } from './components/ChefsSpecialsSection';
@@ -91,12 +92,19 @@ export default function App() {
         />
         <AtmosphericParticles />
 
+        <a
+          href="#main-content"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:bg-[#0E0D0C] focus:border focus:border-[#C5A267] focus:px-4 focus:py-2.5 focus:text-xs focus:tracking-[0.12em] focus:text-[#F3EDE4]"
+        >
+          Skip to main content
+        </a>
+
         <CustomCursor />
         <IntroLoader onComplete={handleIntroComplete} />
 
         <Navbar activeSection={activeSection} onNavigate={handleNavigate} />
 
-        <main className="relative z-10">
+        <main id="main-content" className="relative z-10">
           {/* 1. Home */}
           <HeroSection
             ready={introComplete}
@@ -150,6 +158,7 @@ export default function App() {
           onClose={() => setFullMenuOpen(false)}
           onReserve={() => handleNavigate('#reservations')}
         />
+        <Analytics />
       </div>
     </MotionConfig>
   );

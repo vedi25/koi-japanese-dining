@@ -203,11 +203,11 @@ export function ReservationSection() {
             {/* Direct WhatsApp Concierge */}
             <div className="mt-10 pt-8 border-t border-[#F3EDE4]/12">
               <p className="text-xs tracking-[0.16em] text-[#C5A267] mb-2">
-                Direct Concierge
+                Direct Concierge · Demo Preview
               </p>
               <p className="text-sm text-[#B4ABA0] leading-[1.72] mb-5">
-                Prefer immediate confirmation or arranging a private celebration? Reach
-                our dining concierge directly via WhatsApp.
+                In a live deployment, guests can message the concierge directly via
+                WhatsApp. This concept link prepares a sample draft message only.
               </p>
               <MagneticButton strength={0.26} maxOffset={9}>
                 <a
@@ -217,11 +217,11 @@ export function ReservationSection() {
                   className="btn-silk btn-silk-outline inline-flex items-center justify-center gap-2.5 min-h-[48px] px-7 py-3 text-[12.5px] tracking-[0.1em] transition-colors duration-300 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[#C5A267]"
                 >
                   <MessageCircle className="w-4 h-4 stroke-[1.5]" aria-hidden="true" />
-                  <span>Book via WhatsApp</span>
+                  <span>Preview WhatsApp Draft</span>
                 </a>
               </MagneticButton>
               <p className="mt-3 text-xs text-[#B4ABA0]/75 tabular-nums">
-                WhatsApp placeholder: {RESTAURANT_INFO.phoneDisplay}
+                Demo WhatsApp placeholder: {RESTAURANT_INFO.phoneDisplay}
               </p>
             </div>
           </motion.div>
@@ -250,16 +250,16 @@ export function ReservationSection() {
                     <Check className="w-5 h-5 stroke-[1.5]" aria-hidden="true" />
                   </div>
                   <p className="text-xs tracking-[0.18em] text-[#C5A267]">
-                    Request Prepared · Not Yet Confirmed
+                    Demo Inquiry Draft · Not Confirmed
                   </p>
                   <h3 className="mt-2 font-editorial-serif text-3xl sm:text-4xl text-[#F3EDE4] font-normal">
-                    Your inquiry is ready to send.
+                    No reservation has been booked.
                   </h3>
                   <p className="mt-4 text-sm leading-[1.7] text-[#B4ABA0] max-w-lg">
-                    No live booking backend is connected in this preview, so this table
-                    is not yet confirmed. Forward your details below for{' '}
+                    KŌI is a fictional restaurant concept with no live booking backend.
+                    Your sample inquiry for{' '}
                     <span className="text-[#F3EDE4]">{confirmation.snapshot.name}</span>{' '}
-                    via WhatsApp or email to complete confirmation with our concierge.
+                    was validated locally for preview only—nothing has been sent or confirmed.
                   </p>
 
                   <dl className="mt-8 grid grid-cols-2 sm:grid-cols-4 gap-6 border-t border-b border-[#F3EDE4]/12 py-6">
@@ -298,7 +298,7 @@ export function ReservationSection() {
                         className="btn-silk btn-silk-burgundy inline-flex items-center justify-center gap-2 min-h-[46px] px-7 py-3 text-[12.5px] tracking-[0.08em] transition-colors"
                       >
                         <MessageCircle className="w-4 h-4 stroke-[1.5]" aria-hidden="true" />
-                        <span>Confirm via WhatsApp</span>
+                        <span>Preview WhatsApp Draft</span>
                       </a>
                     </MagneticButton>
                     <button
@@ -322,10 +322,17 @@ export function ReservationSection() {
                 >
                   {/* Seating Preference Toggle */}
                   <div>
-                    <label className="block text-xs tracking-[0.14em] text-[#B4ABA0] mb-3">
+                    <span
+                      id="res-seating-label"
+                      className="block text-xs tracking-[0.14em] text-[#B4ABA0] mb-3"
+                    >
                       Seating Preference
-                    </label>
-                    <div className="grid grid-cols-2 border border-[#F3EDE4]/15">
+                    </span>
+                    <div
+                      role="group"
+                      aria-labelledby="res-seating-label"
+                      className="grid grid-cols-2 border border-[#F3EDE4]/15"
+                    >
                       {(['Hinoki Counter', 'Private Dining Room'] as const).map(
                         (option) => {
                           const selected = form.seating === option;
@@ -333,6 +340,7 @@ export function ReservationSection() {
                             <button
                               key={option}
                               type="button"
+                              aria-pressed={selected}
                               onClick={() => updateField('seating', option)}
                               className={`min-h-[46px] px-4 py-2.5 text-xs sm:text-[13px] tracking-[0.04em] transition-colors ${
                                 selected
@@ -398,17 +406,25 @@ export function ReservationSection() {
 
                   {/* Seating Time Chips */}
                   <div>
-                    <span className="flex items-center gap-2 text-xs tracking-[0.12em] text-[#B4ABA0] mb-3">
+                    <span
+                      id="res-time-label"
+                      className="flex items-center gap-2 text-xs tracking-[0.12em] text-[#B4ABA0] mb-3"
+                    >
                       <Clock className="w-3.5 h-3.5 text-[#C5A267]" aria-hidden="true" />
                       <span>Preferred Seating Time</span>
                     </span>
-                    <div className="flex flex-wrap gap-2.5">
+                    <div
+                      role="group"
+                      aria-labelledby="res-time-label"
+                      className="flex flex-wrap gap-2.5"
+                    >
                       {RESTAURANT_INFO.seatings.map((slot) => {
                         const active = form.time === slot;
                         return (
                           <button
                             key={slot}
                             type="button"
+                            aria-pressed={active}
                             onClick={() => updateField('time', slot)}
                             className={`min-h-[42px] px-4 py-2 text-xs tracking-[0.04em] tabular-nums border transition-colors ${
                               active
@@ -524,7 +540,7 @@ export function ReservationSection() {
                       </button>
                     </MagneticButton>
                     <span className="text-xs text-[#B4ABA0]/80">
-                      Preview form only — bookings are confirmed directly by our concierge.
+                      Demo form only — fictional concept; no booking is submitted or confirmed.
                     </span>
                   </div>
                 </motion.form>

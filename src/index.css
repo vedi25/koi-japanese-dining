@@ -26,6 +26,12 @@
     overflow-x: clip;
   }
 
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
   body {
     overflow-x: clip;
     letter-spacing: 0.01em;
